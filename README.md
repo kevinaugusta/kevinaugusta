@@ -23,6 +23,20 @@ Saya tertarik memanfaatkan data dan teknologi untuk mendukung pengambilan keputu
 | Pengelolaan Data | Pemodelan Data, ETL, Data Warehouse |
 | Keahlian Lainnya | Machine Learning, Analisis dan Perancangan Sistem |
 
+## Tools yang Digunakan
+
+**Pemrograman**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**Basis Data dan Platform Data**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Google BigQuery](https://img.shields.io/badge/Google%20BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
+
+**Analisis dan Visualisasi Data**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-A67C00?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-1F4E79?style=flat-square) ![SAS](https://img.shields.io/badge/SAS-0066A1?style=flat-square) ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square)
+
 ## Pengalaman Profesional
 
 **IT Intern - PT LG Electronics Indonesia**  
