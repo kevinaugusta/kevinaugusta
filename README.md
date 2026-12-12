@@ -1,62 +1,63 @@
-# Halo, saya Kevin Augusta Mahartadi
+# Hi, I'm Kevin Augusta Mahartadi
 
-**Mahasiswa Sistem Informasi | Big Data | Analisis Data & Business Intelligence**
+**Information Systems Student | Big Data | Data Analytics & Business Intelligence**
 
-Saya merupakan mahasiswa Sistem Informasi Universitas Multimedia Nusantara (UMN) dengan peminatan Big Data. Saya memiliki pengalaman proyek akademik dalam analisis data, perancangan data warehouse, pembuatan dashboard interaktif, dan pengembangan model machine learning.
+I am an Information Systems student at Universitas Multimedia Nusantara (UMN), specializing in Big Data. My academic projects have included data analysis, data warehouse design, interactive dashboards, and machine learning model development.
 
-Saya tertarik memanfaatkan data dan teknologi untuk mendukung pengambilan keputusan bisnis serta mengembangkan sistem informasi yang efektif.
+I am interested in using data and technology to support business decisions and develop effective information systems.
 
-## Bidang Minat
+## Areas of Interest
 
-- Analisis Data dan Business Intelligence
-- Data Warehouse dan ETL
+- Data Analytics and Business Intelligence
+- Data Warehousing and ETL
 - Machine Learning
-- Analisis Sistem dan Bisnis
+- Systems and Business Analysis
 
-## Keahlian Teknis
+## Technical Skills
 
-| Kategori | Keahlian dan Tools |
+| Category | Skills and Tools |
 | --- | --- |
-| Pemrograman | Python, R, Java, C# |
-| Basis Data dan Platform Data | SQL (MySQL), Google BigQuery |
-| Analisis dan Visualisasi Data | Power BI, Tableau, SAS, Microsoft Excel |
-| Pengelolaan Data | Pemodelan Data, ETL, Data Warehouse |
-| Keahlian Lainnya | Machine Learning, Analisis dan Perancangan Sistem |
+| Programming | Python, R, Java, C# |
+| Databases and Data Platforms | SQL (MySQL), Google BigQuery |
+| Data Analytics and Visualization | Power BI, Tableau, SAS, Microsoft Excel |
+| Data Management | Data Modeling, ETL, Data Warehousing |
+| Other Skills | Machine Learning, Systems Analysis and Design |
 
-## Tools yang Digunakan
+## Tools
 
-**Pemrograman**
+**Programming**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-**Basis Data dan Platform Data**
+**Databases and Data Platforms**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Google BigQuery](https://img.shields.io/badge/Google%20BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
 
-**Analisis dan Visualisasi Data**
+**Data Analytics and Visualization**
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-A67C00?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-1F4E79?style=flat-square) ![SAS](https://img.shields.io/badge/SAS-0066A1?style=flat-square) ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square)
 
-## Proyek
+## Projects
 
-| Proyek | Tools | Semester | Tahun | Penjelasan Proyek |
+| Project | Tools | Semester | Year | Project Description |
 | --- | --- | --- | --- | --- |
-| [Analisis COVID-19 dan Mobilitas Masyarakat Indonesia](https://github.com/kevinaugusta/covid19-mobility-indonesia) | Python, Google Colab, pandas, NumPy, Matplotlib, seaborn, scikit-learn, XGBoost | 3 | 2025 | Menggabungkan data kasus harian dan mobilitas nasional, mengeksplorasi tren, serta membandingkan empat model regresi. |
+| [Predicting Daily COVID-19 Cases in Indonesia Using Mobility Data](https://github.com/kevinaugusta/indonesia-covid19-case-prediction) | Python, Google Colab, pandas, NumPy, Matplotlib, seaborn, scikit-learn, XGBoost | 3 | 2025 | Combined daily COVID-19 records with national mobility data, explored trends, and compared four regression models. |
+| [Academic Publications Data Warehouse](https://github.com/kevinaugusta/academic-publications-data-warehouse) | Power BI, Power Query (M), DAX | 3 | 2025 | Designed a star schema and Power BI reports to analyze publication trends, journal quartiles, and collaboration across study programs. |
 
-## Pengalaman Profesional
+## Professional Experience
 
 **IT Intern - PT LG Electronics Indonesia**  
 2025
 
-Mengembangkan prototipe sistem alur makan karyawan di kantin perusahaan, mulai dari analisis kebutuhan hingga pengembangan program.
+Developed a prototype for the company cafeteria's employee meal workflow, from requirements analysis through implementation.
 
-## Pendidikan
+## Education
 
 **Universitas Multimedia Nusantara**  
-S1 Sistem Informasi - Peminatan Big Data  
-2024 - Sekarang
+Bachelor's program in Information Systems, specializing in Big Data  
+2024–Present
 
-## Kontak
+## Contact
 
 - Email: [augustakevin6@gmail.com](mailto:augustakevin6@gmail.com)
 - LinkedIn: [Kevin Augusta Mahartadi](https://www.linkedin.com/in/kevin-augusta-mahartadi)
