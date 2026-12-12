@@ -41,7 +41,7 @@ Saya tertarik memanfaatkan data dan teknologi untuk mendukung pengambilan keputu
 
 | Proyek | Tools | Semester | Tahun | Penjelasan Proyek |
 | --- | --- | --- | --- | --- |
-| | | | | |
+| [Analisis COVID-19 dan Mobilitas Masyarakat Indonesia](https://github.com/kevinaugusta/covid19-mobility-indonesia) | Python, Google Colab, pandas, NumPy, Matplotlib, seaborn, scikit-learn, XGBoost | 3 | 2025 | Menggabungkan data kasus harian dan mobilitas nasional, mengeksplorasi tren, serta membandingkan empat model regresi. |
 
 ## Pengalaman Profesional
 
