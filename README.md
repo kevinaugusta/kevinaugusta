@@ -25,7 +25,7 @@ Saya tertarik memanfaatkan data dan teknologi untuk mendukung pengambilan keputu
 
 ## Pengalaman Profesional
 
-**IT Intern — PT LG Electronics Indonesia**  
+**IT Intern - PT LG Electronics Indonesia**  
 2025
 
 Mengembangkan prototipe sistem alur makan karyawan di kantin perusahaan, mulai dari analisis kebutuhan hingga pengembangan program.
@@ -33,8 +33,8 @@ Mengembangkan prototipe sistem alur makan karyawan di kantin perusahaan, mulai d
 ## Pendidikan
 
 **Universitas Multimedia Nusantara**  
-S1 Sistem Informasi — Peminatan Big Data  
-2024 – Sekarang
+S1 Sistem Informasi - Peminatan Big Data  
+2024 - Sekarang
 
 ## Kontak
 
