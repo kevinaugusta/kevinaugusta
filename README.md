@@ -35,3 +35,8 @@ Mengembangkan prototipe sistem alur makan karyawan di kantin perusahaan, mulai d
 **Universitas Multimedia Nusantara**  
 S1 Sistem Informasi — Peminatan Big Data  
 2024 – Sekarang
+
+## Kontak
+
+- Email: [augustakevin6@gmail.com](mailto:augustakevin6@gmail.com)
+- LinkedIn: [Kevin Augusta Mahartadi](https://www.linkedin.com/in/kevin-augusta-mahartadi)
