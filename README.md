@@ -37,6 +37,12 @@ Saya tertarik memanfaatkan data dan teknologi untuk mendukung pengambilan keputu
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-A67C00?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-1F4E79?style=flat-square) ![SAS](https://img.shields.io/badge/SAS-0066A1?style=flat-square) ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square)
 
+## Proyek
+
+| Proyek | Tools | Semester | Tahun | Penjelasan Proyek |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
 ## Pengalaman Profesional
 
 **IT Intern - PT LG Electronics Indonesia**  
