@@ -1,37 +1,37 @@
-# Hi, I'm Kevin Augusta Mahartadi
+# Halo, saya Kevin Augusta Mahartadi
 
-**Information Systems Student | Big Data | Data Analytics & Business Intelligence**
+**Mahasiswa Sistem Informasi | Big Data | Analisis Data & Business Intelligence**
 
-I am an Information Systems student at Universitas Multimedia Nusantara (UMN), specializing in Big Data. My academic experience includes data analysis, data warehousing, interactive dashboard development, and machine learning.
+Saya merupakan mahasiswa Sistem Informasi Universitas Multimedia Nusantara (UMN) dengan peminatan Big Data. Saya memiliki pengalaman proyek akademik dalam analisis data, perancangan data warehouse, pembuatan dashboard interaktif, dan pengembangan model machine learning.
 
-I am interested in using data and technology to support business decision-making and develop effective information systems.
+Saya tertarik memanfaatkan data dan teknologi untuk mendukung pengambilan keputusan bisnis serta mengembangkan sistem informasi yang efektif.
 
-## Areas of Interest
+## Bidang Minat
 
-- Data Analytics and Business Intelligence
-- Data Warehousing and ETL
+- Analisis Data dan Business Intelligence
+- Data Warehouse dan ETL
 - Machine Learning
-- System and Business Analysis
+- Analisis Sistem dan Bisnis
 
-## Technical Skills
+## Keahlian Teknis
 
-| Category | Skills and Tools |
+| Kategori | Keahlian dan Tools |
 | --- | --- |
-| Programming | Python, R, Java, C# |
-| Databases and Data Platforms | SQL (MySQL), Google BigQuery |
-| Data Analytics and Visualization | Power BI, Tableau, SAS, Microsoft Excel |
-| Data Management | Data Modeling, ETL, Data Warehousing |
-| Other Competencies | Machine Learning, System Analysis and Design |
+| Pemrograman | Python, R, Java, C# |
+| Basis Data dan Platform Data | SQL (MySQL), Google BigQuery |
+| Analisis dan Visualisasi Data | Power BI, Tableau, SAS, Microsoft Excel |
+| Pengelolaan Data | Pemodelan Data, ETL, Data Warehouse |
+| Keahlian Lainnya | Machine Learning, Analisis dan Perancangan Sistem |
 
-## Professional Experience
+## Pengalaman Profesional
 
 **IT Intern — PT LG Electronics Indonesia**  
 2025
 
-Developed an employee canteen system prototype, from requirements analysis to application development.
+Mengembangkan prototipe sistem alur makan karyawan di kantin perusahaan, mulai dari analisis kebutuhan hingga pengembangan program.
 
-## Education
+## Pendidikan
 
 **Universitas Multimedia Nusantara**  
-Undergraduate Program in Information Systems — Big Data Specialization  
-2024 – Present
+S1 Sistem Informasi — Peminatan Big Data  
+2024 – Sekarang
