@@ -45,6 +45,7 @@ I am interested in using data and technology to support business decisions and d
 | [Academic Publications Data Warehouse](https://github.com/kevinaugusta/academic-publications-data-warehouse) | Power BI, Power Query (M), DAX | 3 | 2025 | Designed a star schema and Power BI reports to analyze publication trends, journal quartiles, and collaboration across study programs. |
 | [Vehicle Fuel Efficiency Classification](https://github.com/kevinaugusta/fuel-efficiency-classification) | Python, Google Colab, pandas, NumPy, scikit-learn, XGBoost, CatBoost, Streamlit | 4 | 2026 | Compared classification models to predict four fuel efficiency levels from vehicle and trip characteristics, selected Random Forest (90.60% test accuracy), and built a Streamlit prototype. |
 | [Healthcare Facility Distribution Disparities in Indonesia](https://github.com/kevinaugusta/Indonesia-healthcare-facility-analytics) | Tableau, Tableau Public | 4 | 2026 | Built interactive dashboards to analyze regional healthcare facility distribution, ratios per 100,000 residents, and intervention priorities across Indonesia (2022–2024). |
+| [UR-Plastic E-Commerce Website](https://github.com/kevinaugusta/ur-plastic-ecommerce) | PHP, Laravel, MySQL, Blade, HTML, CSS, JavaScript, Figma | 4 | 2026 | Collaboratively developed an e-commerce prototype for cosmetic and medical packaging, including a product catalog, shopping cart, simulated checkout, and an admin dashboard. |
 
 ## Professional Experience
 
