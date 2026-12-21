@@ -43,6 +43,7 @@ I am interested in using data and technology to support business decisions and d
 | --- | --- | --- | --- | --- |
 | [Predicting Daily COVID-19 Cases in Indonesia Using Mobility Data](https://github.com/kevinaugusta/indonesia-covid19-case-prediction) | Python, Google Colab, pandas, NumPy, Matplotlib, seaborn, scikit-learn, XGBoost | 3 | 2025 | Combined daily COVID-19 records with national mobility data, explored trends, and compared four regression models. |
 | [Academic Publications Data Warehouse](https://github.com/kevinaugusta/academic-publications-data-warehouse) | Power BI, Power Query (M), DAX | 3 | 2025 | Designed a star schema and Power BI reports to analyze publication trends, journal quartiles, and collaboration across study programs. |
+| [Vehicle Fuel Efficiency Classification](https://github.com/kevinaugusta/fuel-efficiency-classification) | Python, Google Colab, pandas, NumPy, scikit-learn, XGBoost, CatBoost, Streamlit | 4 | 2026 | Compared classification models to predict four fuel efficiency levels from vehicle and trip characteristics, selected Random Forest (90.60% test accuracy), and built a Streamlit prototype. |
 
 ## Professional Experience
 
