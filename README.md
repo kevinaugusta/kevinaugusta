@@ -64,7 +64,7 @@ July – August 2026
 
 **Universitas Multimedia Nusantara**  
 Bachelor's program in Information Systems, specializing in Big Data  
-2024–Present
+2024-Present
 
 ## Contact
 
