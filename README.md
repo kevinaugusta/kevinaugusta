@@ -50,10 +50,17 @@ I am interested in using data and technology to support business decisions and d
 
 ## Professional Experience
 
-**IT Intern - PT LG Electronics Indonesia**  
+**IT Intern | PT LG Electronics Indonesia**  
 2025
 
-Developed a prototype for the company cafeteria's employee meal workflow, from requirements analysis through implementation.
+- Analyzed user requirements for prototype development.
+- Developed a prototype application for the company's cafeteria.
+
+**Kitchen Assistant (Part-time) | Temen Nobi**  
+July – August 2026
+
+- Assisted with daily kitchen operations, from food preparation to serving.
+- Served customers and handled orders and cashier transactions.
 
 ## Education
 
