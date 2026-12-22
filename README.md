@@ -2,9 +2,7 @@
 
 **Information Systems Student | Big Data | Data Analytics & Business Intelligence**
 
-I am an Information Systems student at Universitas Multimedia Nusantara (UMN), specializing in Big Data. My academic projects have included data analysis, data warehouse design, interactive dashboards, and machine learning model development.
-
-I am interested in using data and technology to support business decisions and develop effective information systems.
+I am an Information Systems student at Universitas Multimedia Nusantara (UMN), specializing in Big Data. My academic projects have included data analysis, data warehouse design, interactive dashboards, and machine learning model development. I am interested in using data and technology to support business decisions and develop effective information systems.
 
 ## Areas of Interest
 
